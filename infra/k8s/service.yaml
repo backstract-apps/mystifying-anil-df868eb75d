@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: mystifying-anil-df868eb75d-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: mystifying-anil-df868eb75d
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
